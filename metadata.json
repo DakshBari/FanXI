@@ -1,0 +1,8 @@
+{
+  "name": "FanXI",
+  "description": "Predict the game. Feel every moment. Challenge your friends. Interactive social cricket prediction and FanPulse watch-party experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

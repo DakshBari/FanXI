@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: fanxi
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/cricket/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: CRICKETDATA_API_KEY
+        sync: false
